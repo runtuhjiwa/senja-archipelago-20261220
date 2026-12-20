@@ -1,3 +1,7 @@
+// Senja Archipelago — Courier of the Rings, entered in make.fun's flight bounty.
+// The game under game/ is a sunset archipelago flight: thread the festival rings,
+// parachute cargo onto island pads, then land on the home strip before dark.
+// This program hands that game in exactly as the kit prescribes below.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
