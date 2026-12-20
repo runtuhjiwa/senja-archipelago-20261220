@@ -1,5 +1,9 @@
 # Senja Archipelago — Courier of the Rings
 
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/runtuhjiwa/senja-archipelago-20261220/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/runtuhjiwa/senja-archipelago-20261220/reward.svg)
+
 A complete flight game for the browser, built for make.fun's
 "Make the best flight game" bounty. No build step, no network, no assets:
 every island, instrument and engine note is drawn or synthesised in code.
